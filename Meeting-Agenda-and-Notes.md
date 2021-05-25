@@ -25,7 +25,7 @@ Minutes:
 Attachments:
 - [ChubaoFS Best Practice](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/best_practice_v20210520.pdf)
 
-video Records:
+Video Records:
 - [best_practice.z01](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z01)
 - [best_practice.z02](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z02)
 - [best_practice.z03](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z03)
