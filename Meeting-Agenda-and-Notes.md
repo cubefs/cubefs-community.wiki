@@ -23,33 +23,12 @@ Minutes:
 - ChubaoFS Best Practice 
 
 Attachments:
-- [ChubaoFS Best Practice](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/best_practice_v20210520.pdf)
+- [ChubaoFS Best Practice](https://github.com/chubaofs/community/wiki/meeting-doc/20210520/best_practice_v20210520.pdf)
 
 Video Records:
 
-[2021-05-20-best-practice](https://www.bilibili.com/video/BV12v411G7Cx?share_medium=android&share_plat=android&share_source=WEIXIN&share_tag=s_i&timestamp=1622096730&unique_k=ypyL36)
+- [2021-05-20-best-practice](https://www.bilibili.com/video/BV12v411G7Cx?share_medium=android&share_plat=android&share_source=WEIXIN&share_tag=s_i&timestamp=1622096730&unique_k=ypyL36)
 
-- [best_practice.z01](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z01)
-- [best_practice.z02](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z02)
-- [best_practice.z03](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z03)
-- [best_practice.z04](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z04)
-- [best_practice.z05](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z05)
-- [best_practice.z06](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z06)
-- [best_practice.z07](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z07) 
-- [best_practice.z08](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z08)
-- [best_practice.z09](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z09) 
-- [best_practice.z10](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z10) 
-- [best_practice.z11](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z11) 
-- [best_practice.z12](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z12)
-- [best_practice.z13](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z13)
-- [best_practice.z14](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z14)
-- [best_practice.z15](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z15) 
-- [best_practice.z16](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z16)
-- [best_practice.z17](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z17)
-- [best_practice.z18](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z18)
-- [best_practice.z19 ](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z19)  
-- [best_practice.z20](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z20)
-- [best_practice.zip](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.zip)
 ### 2021/04/22
 Topic:
 - 
@@ -77,8 +56,8 @@ Minutes:
 - ChubaoFs support Dir content summary
 
 Attachments:
-- [cross_zone.pdf](https://github.com/chubaofs/community/wiki/metting-doc/cross_zone.pdf)
-- [getsummary.pdf](https://github.com/chubaofs/community/wiki/metting-doc/getsummary.pdf)
+- [cross_zone.pdf](https://github.com/chubaofs/community/wiki/meeting-doc/cross_zone.pdf)
+- [getsummary.pdf](https://github.com/chubaofs/community/wiki/meeting-doc/getsummary.pdf)
 
 ***
 ### 2020/10/13
