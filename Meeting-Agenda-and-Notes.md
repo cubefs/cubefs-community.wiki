@@ -26,6 +26,9 @@ Attachments:
 - [ChubaoFS Best Practice](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/best_practice_v20210520.pdf)
 
 Video Records:
+
+[2021-05-20-best-practice](https://www.bilibili.com/video/BV12v411G7Cx?share_medium=android&share_plat=android&share_source=WEIXIN&share_tag=s_i&timestamp=1622096730&unique_k=ypyL36)
+
 - [best_practice.z01](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z01)
 - [best_practice.z02](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z02)
 - [best_practice.z03](https://github.com/chubaofs/community/wiki/metting-doc/record/20210520/20210520_best_practice.z03)
