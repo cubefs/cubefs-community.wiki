@@ -1,4 +1,27 @@
 ## Community Meeting Minutes
+### 2021/07/22
+Topic:
+- 
+ ChubaoFS QOS流控方案
+
+Speaker:
+- @常亮
+
+Attendees:
+- @shuoranliu
+- @龚名威
+- @常亮
+- @张天炯
+- @SEASAN666
+- @王红岩
+- @曾雪伟
+
+Minutes:
+- ChubaoFS QOS流控方案
+
+Attachments:
+- [ChubaoFS QOS流控方案]()
+
 ### 2021/05/20
 Topic:
 - 
@@ -6,7 +29,7 @@ Topic:
  2) ChubaoFS Best Practice 
 
 Speaker:
-- @常量
+- @常亮
 - @曾雪伟
 
 Attendees:
