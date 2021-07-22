@@ -16,7 +16,7 @@ The ChubaoFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2021/07/22 16:00 | @常亮 | @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| QOS 流控方案讨论 |[Minutes & Record]() 
+| 2021/07/22 16:00 | @常亮 | @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| QOS 流控方案讨论 |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20210722) 
 | 2021/06/17 15:00 | @王红岩 | @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| 社区 Issue 梳理与跟踪 |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
 | 2021/05/20 15:00 | @常亮<br>@曾雪伟| @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| 1. 2.5 release 版本迭代进展情况.<br> 2. CBFS系统最佳实践分享 |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
 | 2021/04/22 15:00 | @张天炯<br>@常亮<br>@龚名威| @shuoranliu<br>@张天炯 <br>@常亮 <br>@王红岩  <br> @曾雪伟<br>@龚名威| 1. 2.4 release 版本更新进展.<br> 2. 支持VOL跨ZONE版本. <br> 3. 支持目录统计 |[Minutes](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013)
