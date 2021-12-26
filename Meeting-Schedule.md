@@ -16,10 +16,10 @@ The ChubaoFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2021/07/22 16:00 | @常亮 | @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| QOS 流控方案讨论 |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20210722) 
-| 2021/06/17 15:00 | @王红岩 | @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| 社区 Issue 梳理与跟踪 |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
-| 2021/05/20 15:00 | @常亮<br>@曾雪伟| @shuoranliu<br>@mervinkid<br>@张天炯 <br>@常亮 <br>@王红岩<br> @曾雪伟<br>@龚名威| 1. 2.5 release 版本迭代进展情况.<br> 2. CBFS系统最佳实践分享 |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
-| 2021/04/22 15:00 | @张天炯<br>@常亮<br>@龚名威| @shuoranliu<br>@张天炯 <br>@常亮 <br>@王红岩  <br> @曾雪伟<br>@龚名威| 1. 2.4 release 版本更新进展.<br> 2. 支持VOL跨ZONE版本. <br> 3. 支持目录统计 |[Minutes](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013)
+| 2021/07/22 16:00 | @leonrayang | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on QOS flow control  |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20210722) 
+| 2021/06/17 15:00 | @jadewang198510 | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Sorting and tracking of community issues |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
+| 2021/05/20 15:00 | @leonrayang<br>@Victor1319| @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| 1. 2.5 release iteration progress.<br> 2. CBFS system best practices sharing |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
+| 2021/04/22 15:00 | @tianjiongzhang<br>@leonrayang<br>@GongWilliam| @shuoranliu<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510  <br> @Victor1319<br>@GongWilliam| 1. 2.4 release version update progress.<br> 2. volume support cross zone with domain. <br> 3. Support directory space usage statistics |[Minutes](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013)
 | 2020/10/27 21:00 | @mervinkid<br> | @shuoranliu<br>@jzice | 1. Community update.<br> 2. Volume IO monitoring discussion. |
 | 2020/10/13 21:00 | @mervinkid<br> | @shuoranliu<br>@nishuihan | Java SDK & Hadoop Plugin Design & shell demo | [Minutes](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) [Record](https://youtu.be/xSwxnNb6C0E) | 
 | 2020/09/22 21:00 | @mervinkid<br> | @shuoranliu | Community update. | [Minutes](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20200922)
