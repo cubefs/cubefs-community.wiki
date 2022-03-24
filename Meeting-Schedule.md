@@ -1,6 +1,6 @@
 ## Community Meeting Schedule
 
-The ChubaoFS Project holds bi-weekly community online meeting.
+The CubeFS Project holds bi-weekly community online meeting.
 
 **Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/99907101191?pwd=VnJENTNSUWJpaXhiaXJ4VHdYMnNIUT09)
 
