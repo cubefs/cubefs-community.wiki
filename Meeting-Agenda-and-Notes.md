@@ -1,4 +1,33 @@
 ## Community Meeting Minutes
+### 2022/05/26
+Topic:
+- 
+- Cubef recent version features introduction
+- Community code branch Integrate
+- How to better use Cubefs to communicate & answer questions
+
+
+Speaker:
+- @王红岩（Hongyan Wang）
+- @常亮（leonrayang）
+- @于小波（Xiaobo Yu）
+
+Attendees:
+- @shuoranliu
+- @龚名威
+- @常亮
+- @张天炯
+- @王红岩
+- @曾雪伟
+- @贺迟
+
+Minutes:
+- Cubef recent version features introduction）
+- Community code branch Integrate）
+- How to better use Cubefs to communicate & answer questions
+
+
+
 ### 2021/07/22
 Topic:
 - 
