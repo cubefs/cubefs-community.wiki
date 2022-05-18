@@ -14,7 +14,7 @@ Speaker:
 
 Attendees:
 - @shuoranliu
-- @龚名威
+- @吴春欢
 - @常亮
 - @张天炯
 - @王红岩
