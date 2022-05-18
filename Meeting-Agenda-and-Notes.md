@@ -35,7 +35,7 @@ Speaker:
 Attendees:
 - @shuoranliu
 - @龚名威
-- @常量
+- @常亮
 - @张天炯
 - @SEASAN666
 - @王红岩
@@ -61,7 +61,7 @@ Topic:
 
 Speaker:
 - @龚名威
-- @常量
+- @常亮
 - @张天炯
 
 Attendees:
