@@ -4,6 +4,7 @@ Topic:
 - 
 - Cubef recent version features introduction
 - Community code branch Integrate
+- Synchronization of community operations
 - How to better use Cubefs to communicate & answer questions
 
 
