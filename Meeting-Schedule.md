@@ -16,6 +16,7 @@ The CubeFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2021/07/22 16:00 | @leonrayang<br>@jadewang198510<br>@Owen | @ZCola<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on Cubef recent version features introduction  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20220526) 
 | 2021/07/22 16:00 | @leonrayang | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on QOS flow control  |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20210722) 
 | 2021/06/17 15:00 | @jadewang198510 | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Sorting and tracking of community issues |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
 | 2021/05/20 15:00 | @leonrayang<br>@Victor1319| @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| 1. 2.5 release iteration progress.<br> 2. CBFS system best practices sharing |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
