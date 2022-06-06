@@ -10,10 +10,10 @@ Topic:
 Speaker:
 - @王红岩（Hongyan Wang）
 - @常亮（leonrayang）
-- @于小波（Xiaobo Yu）
+- @唐之享(Owen)
 
 Attendees:
-- @shuoranliu
+- @ZCola
 - @吴春欢
 - @常亮
 - @张天炯
@@ -26,7 +26,8 @@ Minutes:
 - Community code branch Integrate）
 - How to better use Cubefs to communicate & answer questions
 
-
+Video Records:
+https://ocs-cn-north1.heytapcs.com/cubefs/community/2022年5月社区会议.mp4
 
 ### 2021/07/22
 Topic:
