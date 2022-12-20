@@ -2,7 +2,7 @@
 ### 2022/12/22
 Topic:
 - 
-- Cubef recent version features introduction
+- CubeFS recent version features introduction
 - A Study on CubeFS POSIX Interface Atomicity Scheme Technology
 
 
@@ -25,7 +25,7 @@ Attendees:
 - @M1eyu
 
 Minutes:
-- Cubef recent version features introduction
+- CubeFS recent version features introduction
 - A Study on CubeFS POSIX Interface Atomicity Scheme Technology
 
 
@@ -35,7 +35,7 @@ Minutes:
 ### 2022/05/26
 Topic:
 - 
-- Cubef recent version features introduction
+- CubeFS recent version features introduction
 - Community code branch Integrate
 - How to better use Cubefs to communicate & answer questions
 
@@ -55,7 +55,7 @@ Attendees:
 - @贺迟
 
 Minutes:
-- Cubef recent version features introduction）
+- CubeFS recent version features introduction）
 - Community code branch Integrate）
 - How to better use Cubefs to communicate & answer questions
 
@@ -65,7 +65,7 @@ https://ocs-cn-north1.heytapcs.com/cubefs/community/2022年5月社区会议.mp4
 ### 2021/07/22
 Topic:
 - 
- ChubaoFS QOS流控方案
+ CubeFS QOS流控方案
 
 Speaker:
 - @常亮
@@ -80,16 +80,16 @@ Attendees:
 - @曾雪伟
 
 Minutes:
-- ChubaoFS QOS流控方案
+- CubeFS QOS流控方案
 
 Attachments:
-- [ChubaoFS QOS流控方案]()
+- [CubeFS QOS流控方案]()
 
 ### 2021/05/20
 Topic:
 - 
- 1) ChubaoFs 2.5 release update. 
- 2) ChubaoFS Best Practice 
+ 1) CubeFS 2.5 release update. 
+ 2) CubeFS Best Practice 
 
 Speaker:
 - @常亮
@@ -105,11 +105,11 @@ Attendees:
 - @曾雪伟
 
 Minutes:
-- ChubaoFs 2.5 release update. 
-- ChubaoFS Best Practice 
+- CubeFS 2.5 release update. 
+- CubeFS Best Practice 
 
 Attachments:
-- [ChubaoFS Best Practice](https://github.com/chubaofs/community/wiki/meeting-doc/20210520/best_practice_v20210520.pdf)
+- [CubeFS Best Practice](https://github.com/chubaofs/community/wiki/meeting-doc/20210520/best_practice_v20210520.pdf)
 
 Video Records:
 
@@ -118,9 +118,9 @@ Video Records:
 ### 2021/04/22
 Topic:
 - 
- 1) ChubaoFs 2.4 release update. 
- 2) ChubaoFS support vol cross zone
- 3) ChubaoFs support Dir content summary
+ 1) CubeFS 2.4 release update. 
+ 2) CubeFS support vol cross zone
+ 3) CubeFS support Dir content summary
 
 Speaker:
 - @龚名威
@@ -137,9 +137,9 @@ Attendees:
 - @曾雪伟
 
 Minutes:
-- ChubaoFS v2.4 released. 
-- ChubaoFS support vol cross zone
-- ChubaoFs support Dir content summary
+- CubeFS v2.4 released. 
+- CubeFS support vol cross zone
+- CubeFS support Dir content summary
 
 Attachments:
 - [cross_zone.pdf](https://github.com/chubaofs/community/wiki/meeting-doc/cross_zone.pdf)
@@ -148,7 +148,7 @@ Attachments:
 ***
 ### 2020/10/13
 Topic:
-- ChubaoFS Java SDK and Hadoop Plugin Design and shell demo.
+- CubeFS Java SDK and Hadoop Plugin Design and shell demo.
 
 Speaker:
 - @mervinkid
@@ -159,13 +159,13 @@ Attendees:
 - @hooklee2000 
 
 Minutes:
-- ChubaoFS Hadoop Plugin repository: [chubaofs-hadoop](https://github.com/chubaofs/chubaofs-hadoop)
+- CubeFS Hadoop Plugin repository: [CubeFS-hadoop](https://github.com/chubaofs/chubaofs-hadoop)
 - Dynamic library and Java SDK (low-level API) development branch: [chubaofs:libsdk-dev](https://github.com/chubaofs/chubaofs/tree/libsdk-dev)
 - Dynamic library and Java SDK (high-level API) development branch: [chubaofs:libsdk-hl-dev](https://github.com/chubaofs/chubaofs/tree/libsdk-hl-dev)
 - The code and functions of `libsdk-dev` and `libsdk-hl-dev` will be integrated.
 
 Attachments:
-- [ChubaoFS Java SDK and Hadoop Plugin.pdf](https://github.com/chubaofs/chubaofs/files/5372055/ChubaoFS.Java.SDK.and.Hadoop.Plugin.pdf)
+- [CubeFS Java SDK and Hadoop Plugin.pdf](https://github.com/chubaofs/chubaofs/files/5372055/ChubaoFS.Java.SDK.and.Hadoop.Plugin.pdf)
 - [Meeting Record](https://youtu.be/xSwxnNb6C0E)
 
 ***
@@ -181,14 +181,14 @@ Attendees:
 - @shuoranliu
 
 Minutes:
-- ChubaoFS `v2.2.2` released. For detail see PR[#939](https://github.com/chubaofs/chubaofs/pull/939).
-- ChubaoFS CSI `v2.2.2.110.0` for ChubaoFS `v2.2.2` and CSI `v1.1.0` will be released before Oct 1, 2020.
-- ChubaoFS CSI `v2.2.2.030.0` for ChubaoFS `v2.2.2` and CSI `v0.3.0` will be released before Oct 1, 2020.
-- ChubaoFS Helm `v2.2.2.110.0` for ChubaoFS `v2.2.2`, CSI `v1.1.0` and Helm 3 will be released before Oct 1, 2020.
-- ChubaoFS Helm `v2.2.2.030.0` for ChubaoFS `v2.2.2`, CSI `v0.3.0` and Helm 3 will be released before Oct 1, 2020.
+- CubeFS `v2.2.2` released. For detail see PR[#939](https://github.com/chubaofs/chubaofs/pull/939).
+- CubeFS CSI `v2.2.2.110.0` for ChubaoFS `v2.2.2` and CSI `v1.1.0` will be released before Oct 1, 2020.
+- CubeFS CSI `v2.2.2.030.0` for ChubaoFS `v2.2.2` and CSI `v0.3.0` will be released before Oct 1, 2020.
+- CubeFS Helm `v2.2.2.110.0` for ChubaoFS `v2.2.2`, CSI `v1.1.0` and Helm 3 will be released before Oct 1, 2020.
+- CubeFS Helm `v2.2.2.030.0` for ChubaoFS `v2.2.2`, CSI `v0.3.0` and Helm 3 will be released before Oct 1, 2020.
 
 Attachements:
-- [ChubaoFS Community Meeting 2020-09-22.pdf](https://github.com/chubaofs/chubaofs/files/5274095/ChubaoFS.Community.Meeting.2020-09-22.pdf)
+- [CubeFS Community Meeting 2020-09-22.pdf](https://github.com/chubaofs/chubaofs/files/5274095/ChubaoFS.Community.Meeting.2020-09-22.pdf)
 
 ***
 
@@ -215,7 +215,7 @@ Minutes:
 Attachments:
 
 - [Meeting Record](https://zoom.com.cn/rec/share/H33yQk9iLnUpQ65eBOrbw73OmrnnbCDCHcc81cgwABVw1Ea59ZV0GrRHRXkGeFc.-YyxwDuc6En1tRX_?startTime=1599568863000)
-- [ChubaoFS Community Meeting 2020-09-08.pdf](https://github.com/chubaofs/chubaofs/files/5192669/ChubaoFS.Community.Meeting.2020-09-08.pdf)
+- [CubeFS Community Meeting 2020-09-08.pdf](https://github.com/chubaofs/chubaofs/files/5192669/ChubaoFS.Community.Meeting.2020-09-08.pdf)
 - [Introduce Datapartition Selector.pdf](https://github.com/chubaofs/chubaofs/files/5192678/Introduce.Datapartition.Selector.pdf)
 
 ***
@@ -224,8 +224,8 @@ Attachments:
 
 Topic:
 - Community update.
-- Spark Shuffle on ChubaoFS Discussion - by @zhuzhengyi
-- ChubaoFS Java SDK Discussion - by @shuoranliu
+- Spark Shuffle on CubeFS Discussion - by @zhuzhengyi
+- CubeFS Java SDK Discussion - by @shuoranliu
 
 Speaker:
 - @mervinkid
@@ -241,8 +241,8 @@ Minutes:
 
 Attachments: 
 - [Meeting Record](https://zoom.com.cn/rec/share/nEabSJWRxn1RV-aFA8_uHwYH411nynvYW5oGh77KgvaKznMwA9qjILPMY7JSf22h.aWZToRwEsINDOIDz?startTime=1598965131000)
-- [Presentation - ChubaoFS Community Meeting 2020-09-01](https://github.com/chubaofs/chubaofs/files/5165754/ChubaoFS.Community.Meeting.2020-09-01.pdf)
-- [Presentation - ChubaoFS Spark Shuffle](https://github.com/chubaofs/chubaofs/files/5165848/ChubaoFS.Spark.Shuffle.Research.pdf)
+- [Presentation - CubeFS Community Meeting 2020-09-01](https://github.com/chubaofs/chubaofs/files/5165754/ChubaoFS.Community.Meeting.2020-09-01.pdf)
+- [Presentation - CubeFS Spark Shuffle](https://github.com/chubaofs/chubaofs/files/5165848/ChubaoFS.Spark.Shuffle.Research.pdf)
 
 ***
 
@@ -270,8 +270,8 @@ Minutes:
 
 - Publicize the functions under development in the form of Issue, PR, or code branch to improve the efficiency of community collaboration.
 
-- Increase the development priority of **Spark Shuffle on ChubaoFS**. The JD.com team discloses the current design and code, and community contributors collaborate to complete the development of this feature.
+- Increase the development priority of **Spark Shuffle on CubeFS **. The JD.com team discloses the current design and code, and community contributors collaborate to complete the development of this feature.
 
 Attachements:
 - [Meeting Record](https://zoom.com.cn/rec/share/7tBXHbjU91tOXYnptlDVf_QqJ8e7aaa80yYbrvsLzE6n2rYACfmybVlE-otSmjIE?startTime=1598359513000)
-- [Presentation - ChubaoFS Community Meeting 2020-08-25](https://github.com/chubaofs/chubaofs/files/5144711/ChubaoFS.Community.Meeting.2020-8-25.pdf)
+- [Presentation - CubeFS Community Meeting 2020-08-25](https://github.com/chubaofs/chubaofs/files/5144711/ChubaoFS.Community.Meeting.2020-8-25.pdf)
