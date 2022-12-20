@@ -2,11 +2,11 @@
 
 The CubeFS Project holds bi-weekly community online meeting.
 
-**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/99907101191?pwd=VnJENTNSUWJpaXhiaXJ4VHdYMnNIUT09)
+**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/95948653919?pwd=QUFvQ2xNeXpKcE9qMEFHbTdGR09oZz09)
 
-**Meeting Link:** [`999 0710 1191`](https://myoas.zoom.us/j/99907101191?pwd=VnJENTNSUWJpaXhiaXJ4VHdYMnNIUT09)
+**Meeting Link:** [`959 4865 3919`](https://myoas.zoom.us/j/95948653919?pwd=QUFvQ2xNeXpKcE9qMEFHbTdGR09oZz09)
 
-**Meeting Passcode:** `287890`
+**Meeting Passcode:** `448847`
 
 **Time zone:** `Beijing, Shanghai`
 
