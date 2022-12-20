@@ -16,6 +16,7 @@ The CubeFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2022/12/22 19:00 | @wuchunhuang<br>@leonrayang| @ZCola<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@Jiapeng| A Study on CubeFS POSIX Interface Atomicity Scheme Technology  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20221222) 
 | 2022/05/26 16:00 | @leonrayang<br>@jadewang198510<br>@Owen | @ZCola<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on Cubef recent version features introduction  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20220526) 
 | 2021/07/22 16:00 | @leonrayang | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on QOS flow control  |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20210722) 
 | 2021/06/17 15:00 | @jadewang198510 | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Sorting and tracking of community issues |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20201013) 
