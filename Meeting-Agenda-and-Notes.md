@@ -1,4 +1,37 @@
 ## Community Meeting Minutes
+### 2022/12/22
+Topic:
+- 
+- Cubef recent version features introduction
+- A Study on CubeFS POSIX Interface Atomicity Scheme Technology
+
+
+Speaker:
+- @吴春欢（chunhuan wu）
+- @常亮（leonrayang）
+
+Attendees:
+- @ZCola
+- @吴春欢
+- @张天炯
+- @王红岩
+- @曾雪伟
+- @贺迟
+- @佳鹏
+- @mervin
+- @Tom
+- @刘洪通
+- @刘冰
+- @M1eyu
+
+Minutes:
+- Cubef recent version features introduction
+- A Study on CubeFS POSIX Interface Atomicity Scheme Technology
+
+
+
+
+## Community Meeting Minutes
 ### 2022/05/26
 Topic:
 - 
