@@ -28,8 +28,8 @@ Minutes:
 - CubeFS recent version features introduction
 - A Study on CubeFS POSIX Interface Atomicity Scheme Technology
 
-
-
+Video Records:
+https://ocs-cn-north1.heytapcs.com/cubefs/community/2022-12-22%2019.33.23%20%E7%A4%BE%E5%8C%BA%E4%BE%8B%E4%BC%9A.mp4
 
 ## Community Meeting Minutes
 ### 2022/05/26
