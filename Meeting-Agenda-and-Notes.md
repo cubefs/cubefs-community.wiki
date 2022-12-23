@@ -11,18 +11,16 @@ Speaker:
 - @常亮（leonrayang）
 
 Attendees:
-- @ZCola
 - @吴春欢
-- @张天炯
-- @王红岩
-- @曾雪伟
-- @贺迟
 - @佳鹏
 - @mervin
 - @Tom
 - @刘洪通
 - @刘冰
 - @M1eyu
+- @唐经宇
+- @hooklee2000
+- @rain
 
 Minutes:
 - CubeFS recent version features introduction
