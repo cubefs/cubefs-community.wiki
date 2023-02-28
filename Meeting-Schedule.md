@@ -2,11 +2,11 @@
 
 The CubeFS Project holds bi-weekly community online meeting.
 
-**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/95948653919?pwd=QUFvQ2xNeXpKcE9qMEFHbTdGR09oZz09)
+**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/97005243841?pwd=eU9PSXUwN2xneUJTSlA2K2hEU1NQQT09)
 
-**Meeting Link:** [`959 4865 3919`](https://myoas.zoom.us/j/95948653919?pwd=QUFvQ2xNeXpKcE9qMEFHbTdGR09oZz09)
+**Meeting Link:** [`970 0524 3841`](https://myoas.zoom.us/j/97005243841?pwd=eU9PSXUwN2xneUJTSlA2K2hEU1NQQT09)
 
-**Meeting Passcode:** `448847`
+**Meeting Passcode:** `682702`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -16,6 +16,7 @@ The CubeFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/3/2 19:00 | @baijiaruo<br>@hongtongliu<br>@leonrayang| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS Quota Design And Project Progress |[]() 
 | 2022/12/22 19:00 | @wuchunhuang<br>@leonrayang| @ZCola<br>@mervinkid<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@Jiapeng| A Study on CubeFS POSIX Interface Atomicity Scheme Technology  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20221222) 
 | 2022/05/26 16:00 | @leonrayang<br>@jadewang198510<br>@Owen | @ZCola<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on Cubef recent version features introduction  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20220526) 
 | 2021/07/22 16:00 | @leonrayang | @shuoranliu<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on QOS flow control  |[Minutes & Record](https://github.com/chubaofs/community/wiki/Meeting-Agenda-and-Notes#20210722) 
