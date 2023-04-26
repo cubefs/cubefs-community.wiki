@@ -1,7 +1,7 @@
 ## Community Meeting Minutes
 ### 2022/12/22
+
 Topic:
-- 
 - CubeFS recent version features introduction
 - A Study on CubeFS POSIX Interface Atomicity Scheme Technology
 
@@ -29,10 +29,10 @@ Minutes:
 Video Records:
 https://ocs-cn-north1.heytapcs.com/cubefs/community/2022-12-22%2019.33.23%20%E7%A4%BE%E5%8C%BA%E4%BE%8B%E4%BC%9A.mp4
 
-## Community Meeting Minutes
+***
+
 ### 2022/05/26
 Topic:
-- 
 - CubeFS recent version features introduction
 - Community code branch Integrate
 - How to better use Cubefs to communicate & answer questions
@@ -60,10 +60,11 @@ Minutes:
 Video Records:
 https://ocs-cn-north1.heytapcs.com/cubefs/community/2022年5月社区会议.mp4
 
+***
+
 ### 2021/07/22
 Topic:
-- 
- CubeFS QOS流控方案
+- CubeFS QOS流控方案
 
 Speaker:
 - @常亮
@@ -83,11 +84,12 @@ Minutes:
 Attachments:
 - [CubeFS QOS流控方案]()
 
+***
+
 ### 2021/05/20
 Topic:
-- 
- 1) CubeFS 2.5 release update. 
- 2) CubeFS Best Practice 
+- CubeFS 2.5 release update. 
+- CubeFS Best Practice 
 
 Speaker:
 - @常亮
@@ -113,12 +115,13 @@ Video Records:
 
 - [2021-05-20-best-practice](https://www.bilibili.com/video/BV12v411G7Cx?share_medium=android&share_plat=android&share_source=WEIXIN&share_tag=s_i&timestamp=1622096730&unique_k=ypyL36)
 
+***
+
 ### 2021/04/22
 Topic:
-- 
- 1) CubeFS 2.4 release update. 
- 2) CubeFS support vol cross zone
- 3) CubeFS support Dir content summary
+- CubeFS 2.4 release update. 
+- CubeFS support vol cross zone
+- CubeFS support Dir content summary
 
 Speaker:
 - @龚名威
@@ -187,7 +190,6 @@ Minutes:
 
 Attachements:
 - [CubeFS Community Meeting 2020-09-22.pdf](https://github.com/chubaofs/chubaofs/files/5274095/ChubaoFS.Community.Meeting.2020-09-22.pdf)
-
 ***
 
 ### 2020/09/08
