@@ -82,7 +82,7 @@ Minutes:
 - CubeFS QOS流控方案
 
 Attachments:
-- [CubeFS QOS流控方案]()
+- [CubeFS QOS流控方案](https://ocs-cn-north1.heytapcs.com/cubefs/community/CubeFS卷级别流控方案.pdf)
 
 ***
 
