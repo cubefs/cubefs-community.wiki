@@ -1,4 +1,50 @@
 ## Community Meeting Minutes
+### 2023/04/13
+Topic:
+- Datanode source code analysis
+
+Speaker:
+- @Jiango
+
+Attendees:
+- @ZCola
+- @tianjiongzhang
+- @jadewang198510
+- @Victor1319
+- @Huweicai
+- @liubingxing
+- @hongtongliu
+- @M1eyu
+
+Attachments:
+- [Meeting Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023%E5%B9%B44%E6%9C%88%E7%A4%BE%E5%8C%BA%E4%BE%8B%E4%BC%9A.mp4)
+
+***
+
+### 2023/03/02
+Topic:
+- CubeFS Quota Design And Project Progress
+
+Speaker:
+- @baijiaruo
+- @hongtongliu
+- @leonrayang
+
+Attendees:
+- @ZCola
+- @tianjiongzhang
+- @jadewang198510
+- @Victor1319
+- @Huweicai
+- @liubingxing
+- @hongtongliu
+- @M1eyu
+
+Attachments:
+- [Meeting Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/video1018689144.mp4)
+
+***
+
 ### 2022/12/22
 
 Topic:
@@ -26,8 +72,8 @@ Minutes:
 - CubeFS recent version features introduction
 - A Study on CubeFS POSIX Interface Atomicity Scheme Technology
 
-Video Records:
-https://ocs-cn-north1.heytapcs.com/cubefs/community/2022-12-22%2019.33.23%20%E7%A4%BE%E5%8C%BA%E4%BE%8B%E4%BC%9A.mp4
+Attachments:
+- [Meeting Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2022-12-22%2019.33.23%20%E7%A4%BE%E5%8C%BA%E4%BE%8B%E4%BC%9A.mp4)
 
 ***
 
@@ -57,8 +103,8 @@ Minutes:
 - Community code branch Integrate）
 - How to better use Cubefs to communicate & answer questions
 
-Video Records:
-https://ocs-cn-north1.heytapcs.com/cubefs/community/2022年5月社区会议.mp4
+Attachments:
+- [Meeting Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2022年5月社区会议.mp4)
 
 ***
 
