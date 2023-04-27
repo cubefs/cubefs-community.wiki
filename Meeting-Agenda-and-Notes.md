@@ -1,4 +1,25 @@
 ## Community Meeting Minutes
+### 2023/04/27
+Topic:
+- Datanode source code analysis(2)
+
+Speaker:
+- @Jiango
+
+Attendees:
+- @ZCola
+- @tianyuezhang
+- @jadewang198510
+- @Victor1319
+- @Huweicai
+- @chunhuanwu
+- @leonchang
+- @M1eyu
+
+Attachments:
+- [Meeting Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年4月27日社区例会.mp4)
+
+***
 ### 2023/04/13
 Topic:
 - Datanode source code analysis
