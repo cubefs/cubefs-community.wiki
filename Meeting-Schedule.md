@@ -2,11 +2,11 @@
 
 The CubeFS Project holds bi-weekly community online meeting.
 
-**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/97005243841?pwd=eU9PSXUwN2xneUJTSlA2K2hEU1NQQT09)
+**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/99135050098?pwd=VVNtYzNWRTBFZzc2VTVaRGlxVEdpdz09)
 
-**Meeting Link:** [`970 0524 3841`](https://myoas.zoom.us/j/97005243841?pwd=eU9PSXUwN2xneUJTSlA2K2hEU1NQQT09)
+**Meeting Link:** [`991 3505 0098`](https://myoas.zoom.us/j/97005243841?pwd=eU9PSXUwN2xneUJTSlA2K2hEU1NQQT09)
 
-**Meeting Passcode:** `682702`
+**Meeting Passcode:** `724985`
 
 **Time zone:** `Beijing, Shanghai`
 
@@ -16,7 +16,8 @@ The CubeFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2023/4/13 19:00 | @Jiango<br>| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Datanode source code analysis |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年4月社区例会.mp4) 
+| 2023/4/27 19:00 | @Jiango<br>| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Datanode source code analysis(2) |[]() 
+| 2023/4/13 19:00 | @Jiango<br>| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Datanode source code analysis(1) |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年4月社区例会.mp4) 
 | 2023/3/2 19:00 | @baijiaruo<br>@hongtongliu<br>@leonrayang| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS Quota Design And Project Progress |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/video1018689144.mp4) 
 | 2022/12/22 19:00 | @wuchunhuang<br>@leonrayang| @ZCola<br>@mervinkid<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@Jiapeng| A Study on CubeFS POSIX Interface Atomicity Scheme Technology  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20221222) 
 | 2022/05/26 16:00 | @leonrayang<br>@jadewang198510<br>@Owen | @ZCola<br>@mervinkid<br>@tianjiongzhang <br>@leonrayang <br>@jadewang198510<br> @Victor1319<br>@GongWilliam| Discussion on Cubef recent version features introduction  |[Minutes & Record](https://github.com/cubefs/community/wiki/Meeting-Agenda-and-Notes#20220526) 
