@@ -1,4 +1,32 @@
 ## Community Meeting Minutes
+
+### 2023/06/16
+Topic:
+- Developer Activity Recap
+- 3.3.0 version preview
+- 3.3.1 version planning
+
+Speaker:
+- @baijiaruo
+- @leonrayang
+- @amazingchi
+- @chenyanzhao
+
+Attendees:
+- @ZCola
+- @tianyuezhang
+- @jadewang198510
+- @Victor1319
+- @Huweicai
+- @chunhuanwu
+- @leonchang
+- @M1eyu
+
+Attachments:
+- [Meeting Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年6月社区会议.mp4)
+
+***
+
 ### 2023/04/27
 Topic:
 - Datanode source code analysis(2)
