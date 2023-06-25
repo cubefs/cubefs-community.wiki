@@ -16,6 +16,7 @@ The CubeFS Project holds bi-weekly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2023/6/16 19:00 | @baijiaruo<br>| @tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Review of developer activities |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年6月社区会议.mp4) 
 | 2023/4/27 19:00 | @Jiango<br>| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Datanode source code analysis(2) |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年4月27日社区例会.mp4) 
 | 2023/4/13 19:00 | @Jiango<br>| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Datanode source code analysis(1) |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年4月社区例会.mp4) 
 | 2023/3/2 19:00 | @baijiaruo<br>@hongtongliu<br>@leonrayang| @ZCola<br>@tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS Quota Design And Project Progress |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/video1018689144.mp4) 
