@@ -16,7 +16,7 @@ The CubeFS Project holds monthly community online meeting.
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
-| 2024/04/10 19:00 | @mingwei<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| doc& csi sig |[Minutes & Record](https://www.bilibili.com/video/BV1ZD421p7Ro/) 
+| 2024/04/10 19:00 | @mingwei<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Doc&CSI SIG |[Minutes & Record](https://www.bilibili.com/video/BV1ZD421p7Ro/) 
 | 2024/02/01 19:00 | @Whale Tang<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| annual summary |[Minutes & Record]() 
 | 2023/10/26 19:00 | @zhengshuqiang<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| blobnode optimization & Recycle Bin Introduction |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年10月26日社区例会.mp4) 
 | 2023/6/16 19:00 | @baijiaruo<br>| @tianjiongzhang<br>@jadewang198510<br> @Victor1319<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Review of developer activities |[Minutes & Record](https://ocs-cn-north1.heytapcs.com/cubefs/community/2023年6月社区会议.mp4) 
