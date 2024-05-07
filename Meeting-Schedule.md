@@ -1,7 +1,7 @@
 ## Community Meeting Schedule
 
 The CubeFS Project holds monthly community online meeting.
-Typically, on the second Thursday of each month, at 7 PM in the Beijing time zone.
+Typically, on the second Wednesday of each month, at 7 PM in the Beijing time zone.
 
 **Meeting Application:** [Tencent Meeting](https://meeting.tencent.com/dm/IpNLDdT7uyEH)
 
