@@ -1,12 +1,11 @@
 ## Community Meeting Schedule
 
 The CubeFS Project holds monthly community online meeting.
+Typically, on the second Thursday of each month, at 7 PM in the Beijing time zone.
 
-**Meeting Application:** [ZOOM Meeting](https://myoas.zoom.us/j/99135050098?pwd=VVNtYzNWRTBFZzc2VTVaRGlxVEdpdz09)
+**Meeting Application:** [Tencent Meeting](https://meeting.tencent.com/dm/IpNLDdT7uyEH)
 
-**Meeting Link:** [`991 3505 0098`](https://myoas.zoom.us/j/97005243841?pwd=eU9PSXUwN2xneUJTSlA2K2hEU1NQQT09)
-
-**Meeting Passcode:** `724985`
+**Meeting Link:** [`367-3515-2151`](https://meeting.tencent.com/dm/IpNLDdT7uyEH)
 
 **Time zone:** `Beijing, Shanghai`
 
