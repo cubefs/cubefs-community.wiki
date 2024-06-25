@@ -15,6 +15,7 @@ Typically, on the second Wednesday of each month, at 7 PM in the Beijing time zo
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links |
 | -------------- | ---------- | --------- | ----- | ----- |
+| 2024/06/12 19:00 |@mingwei<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS CSI dev guide |[Minutes & Record](https://www.bilibili.com/video/BV1Vg3ceLErK/) 
 | 2024/05/08 19:00 | @Victor1319<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS v3.3.2 features |[Minutes & Record](https://www.bilibili.com/video/BV1dw4m1Q7x1) 
 | 2024/04/10 19:00 | @mingwei<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Doc&CSI SIG |[Minutes & Record](https://www.bilibili.com/video/BV1ZD421p7Ro/) 
 | 2024/02/01 19:00 | @Whale Tang<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| annual summary |[Minutes & Record]() 
