@@ -1,5 +1,4 @@
 ## Community Meeting Minutes
-
 ### 2023/06/16
 Topic:
 - Developer Activity Recap
