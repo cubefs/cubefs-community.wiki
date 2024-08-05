@@ -1,6 +1,6 @@
 Recent meeting agenda and notes : [link](https://github.com/cubefs/cubefs-community/tree/master/meeting/2024)
 
-History meeting agentda and notes:
+History meeting agenda and notes:
 ## Community Meeting Minutes
 ### 2023/04/27
 Topic:
