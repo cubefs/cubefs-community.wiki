@@ -15,6 +15,7 @@ Typically, on the second Wednesday of each month, at 7 PM in the Beijing time zo
 
 | Scheduled Time | Speakers   | Attendees | Topic | Links | Meeting Agenda and Notes |
 | -------------- | ---------- | --------- | ----- | ----- | ------------------------ |
+| 2024/09/11 19:00 | @Victor1319<br>|  @tangdeyi<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS multi-AZ deployment |[Minutes & Record](https://www.bilibili.com/video/BV1JztLeBEsv/) |[Agenda and Notes](https://github.com/cubefs/cubefs-community/blob/master/meeting/2024/2024-09-11-en.md)
 | 2024/08/07 19:00 |@tangdeyi<br>|  @tangdeyi<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| Cross-Region Replication |[Minutes & Record](https://www.bilibili.com/video/BV1HWYheeEbL/) |[Agenda and Notes](https://github.com/cubefs/cubefs-community/blob/master/meeting/2024/2024-08-07-en.md)
 | 2024/07/17 19:00 |@huzhongchao<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS MultiRaft Design |[Minutes & Record](https://www.bilibili.com/video/BV1Qo8EerEb6/) |[Agenda and Notes](https://github.com/cubefs/cubefs-community/blob/master/meeting/2024/2024-07-17-en.md)
 | 2024/06/12 19:00 |@mingwei<br>|  @Victor1319<br>@leonrayang<br>@Huweicai<br>@liubingxing<br>@hongtongliu<br>@M1eyu| CubeFS CSI dev guide |[Minutes & Record](https://www.bilibili.com/video/BV1Vg3ceLErK/) |[Agenda and Notes](https://github.com/cubefs/cubefs-community/blob/master/meeting/2024/2024-06-12-en.md) 
